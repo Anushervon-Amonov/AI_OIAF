@@ -1,0 +1,19 @@
+{
+  "architecture": "EfficientNet-B0",
+  "input_size": 224,
+  "classes": [
+    "Apple",
+    "Bell_Pepper",
+    "Blueberry",
+    "Cherry",
+    "Corn",
+    "Grape",
+    "OUT_OF_35",
+    "Peach",
+    "Potato",
+    "Raspberry",
+    "Squash",
+    "Strawberry",
+    "Tomato"
+  ]
+}
